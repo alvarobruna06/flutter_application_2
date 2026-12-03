@@ -46,9 +46,20 @@ class _ImageBublle extends StatelessWidget {
       child: Image.network(
         'https://media1.tenor.com/m/0_YDktK6QDsAAAAd/luis-rubiales-dimitir.gif',
         webHtmlElementStrategy: WebHtmlElementStrategy.prefer,
-         width: size.width * 0.2,
+        width: size.width * 0.2,
         height: 150,
         fit: BoxFit.cover,
+        loadingBuilder: (context, child, loadingProgress) {
+          if (loadingProgress == null) return child;
+          return Center(
+            child: CircularProgressIndicator(
+              value: loadingProgress.expectedTotalBytes != null
+                  ? loadingProgress.cumulativeBytesLoaded /
+                        loadingProgress.expectedTotalBytes!
+                  : null
+            ),
+          );
+        },
       ),
     );
   }

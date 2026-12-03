@@ -1,5 +1,6 @@
 import 'package:flutter_application_2/presentation/widgets/chat/her_message_bubble.dart';
 import 'package:flutter_application_2/presentation/widgets/chat/my_message_bubble.dart';
+import 'package:flutter_application_2/presentation/widgets/shared/message_field_box.dart';
 import 'package:material_ui/material_ui.dart';
 
 class ChatScreen extends StatelessWidget {
@@ -40,7 +41,10 @@ class _ChatView extends StatelessWidget {
                       return ( index % 2 == 0 )
                         ? const HerMessageBubble()
                         : const MyMessageBubble();
-                    })),
+                    }
+                )
+            ),
+            MessageFieldBox()
           ],
         ),
       ),

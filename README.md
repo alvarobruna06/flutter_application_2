@@ -4,7 +4,9 @@ A new Flutter project.
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+Esta es mi primera aplicación de flutters que consiste en un chat, parecido al de WhatsApp
+Pd: la aplicación contiene errores
+
 
 A few resources to get you started if this is your first Flutter project:
 
